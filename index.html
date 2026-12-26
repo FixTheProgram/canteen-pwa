@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#14532d">
+<title>Canteen Order</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Campus Canteen</h1><p id="net" role="status"></p></header>
+<main>
+  <section><h2>Menu</h2><ul id="menu"></ul></section>
+  <section>
+    <h2>Your order</h2>
+    <ul id="cart"></ul>
+    <p class="total">Total: ₹<span id="total">0</span></p>
+    <label for="name">Your name</label>
+    <input id="name" autocomplete="name">
+    <button id="place">Place order</button>
+    <p id="msg" role="status"></p>
+  </section>
+  <section><h2>Past orders</h2><ul id="history"></ul></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
